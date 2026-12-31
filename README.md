@@ -23,7 +23,9 @@ git clone https://github.com/uqer1244/orca-review-council.git \
 
 ### Orca 언리스트 공유 링크
 
-TBD — `orca skills share`로 발급한 링크를 이 절에 붙입니다. (Orca Settings → Share Skills 활성화 필요)
+Orca 데스크톱 앱의 Settings → Share Skills에서 "Allow agents and the Orca CLI to publish skill links"를 켠 뒤,
+`orca skills share --skill orca-review-council --bundle-name "Orca Review Council"`로 발급할 수 있습니다.
+발급된 링크는 이 절에 추가됩니다.
 
 ## 요구 사항
 
